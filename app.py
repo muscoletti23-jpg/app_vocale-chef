@@ -96,7 +96,7 @@ if audio_bytes and api_key:
             try:
                 client = genai.Client(api_key=api_key)
                 response = client.models.generate_content(
-                    model="gemini-2.5-flash",
+                    model="gemini-3.5-flash-lite",
                     contents=[
                         PROMPT_SISTEMA,
                         types.Part.from_bytes(data=audio_bytes, mime_type=mime_type)
